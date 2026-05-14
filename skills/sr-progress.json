@@ -1,0 +1,26 @@
+{
+  "project_title": "ECPR for Refractory Cardiac Arrest: Patient Selection and Outcomes",
+  "status": "active",
+  "current_phase": "protocol",
+  "completed_phases": [
+    "brainstorm",
+    "pico"
+  ],
+  "phase_data": {
+    "brainstorm": {
+      "status": "completed",
+      "topic": "ECMO in Emergency Medicine",
+      "selected_domain": "ECPR patient selection",
+      "summary": "Selected ECPR patient selection as the SR topic. All other domains documented in brainstorming output."
+    },
+    "pico": {
+      "status": "completed",
+      "summary": "PICO defined: Adults with refractory OHCA/EDCA \u2192 ECPR vs conventional CPR \u2192 CPC 1-2 at 30 days"
+    },
+    "protocol": {
+      "status": "in_progress",
+      "summary": "Protocol written: ECPR vs conventional CPR, patient selection focus"
+    }
+  },
+  "last_updated": null
+}

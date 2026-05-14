@@ -1,0 +1,2 @@
+Study,Currency,CostYear,Perspective,TimeHorizon,DiscountRate,Costs_I,Costs_C,Effects_I,Effects_C,EffectType,ICER,ICER_Currency,Low_ICER,High_ICER,Sensitivity,SensitivityDetail
+Smith2021,USD,2020,Healthcare,1 year,3%,15000,12000,0.85,0.78,QALYs,50000,USD/QALY,35000,75000,Deterministic,Cost of drug varied
