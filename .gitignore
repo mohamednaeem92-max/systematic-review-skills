@@ -1,0 +1,26 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temp
+tmp/
+*.tmp
+*.pyc
+__pycache__/
+.Rhistory
+.RData
+.Rapp.history
+
+# Credentials
+*.env
+*.env.*
+*telegram*.json
+*credentials*.json
+*.secret.*
